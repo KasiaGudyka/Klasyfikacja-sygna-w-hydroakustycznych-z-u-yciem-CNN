@@ -5,7 +5,7 @@ generate_labelled_data.py
 Program generujący dane do uczenia detekcji celu. Zawiera następujące funkcje:
 - Wybrany przez użytkownika czas trwania scen (np. ~0.5–1.0 s).
 - W każdej scenie generowane jest tło oraz (opcjonalnie) pojedynczy epizod celu.
-- labels.npy zawiera oznaczone za pomocą flaf start i end pojawienie się celu w scenie.
+- labels.npy zawiera oznaczone za pomocą flag start i end pojawienie się celu w scenie.
 
 
 Generowana struktura katalogów:

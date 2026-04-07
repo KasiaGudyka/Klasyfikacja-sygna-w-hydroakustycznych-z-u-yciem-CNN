@@ -6,3 +6,4 @@ pip3 install typeguard
 pip3 install torch torchvision torchaudio
 pip3 install scipy
 pip3 install tkinter
+python3 GUICNN.py
